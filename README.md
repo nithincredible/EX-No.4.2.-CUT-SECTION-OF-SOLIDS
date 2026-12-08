@@ -1,6 +1,6 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
 ## DATE:
-11.11.26
+7.11.26
 ## AIM: 
 To create the solid model from given drawing and section the solid model
 
